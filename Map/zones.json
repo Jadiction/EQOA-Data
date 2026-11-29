@@ -806,7 +806,7 @@
     { "name": "A loose stone"                 , "x":  4343, "y":  8151, "category": "other", "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Treasure Chest"                , "x":  4356, "y":  6518, "category": "other", "icon": "envelope", "style": {"color":"#f97316"} },
     { "name": "Fippy Darkpaw (5)"             , "x":  3837, "y":  5758, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
-    { "name": "Fippy Darkpaw (5)"             , "x":  4489, "y":  6062, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
+    { "name": "Fippy Darkpaw (5)"             , "x":  4497, "y":  6068, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Fippy Darkpaw (5)"             , "x":  4464, "y":  5771, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Dristan Blane"                 , "x": 13659, "y":  4522, "category": "quest", "questGuideIds": ["23-47/25"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Nascien Vladya"                , "x": 13575, "y":  5567, "category": "quest", "questGuideIds": ["23-47/25"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
@@ -2149,6 +2149,8 @@
     { "name": "Cyclops"                       , "x":  6896, "y":  8633, "category": "camp", "levelRange": "46-50", "icon": "Skull", "style": {"color":"#f1f5f9"} },
     { "name": "Sage Wythin (Druid/Wizard)"    , "x":  5731, "y":  9552, "category": "other", "icon": "Hat Wizard", "style": {"color":"#f1f5f9"} },
     { "name": "Ankextet runner"               , "x":  5948, "y": 10887, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "Skull", "style": {"color":"#f1f5f9"} },
-    { "name": "Unessa Agmar"                  , "x": 13664, "y":  5525, "category": "quest", "questGuideIds": ["weres/werehunter"], "icon": "map-marker", "style": {"color":"#f1f5f9"} }
+    { "name": "Unessa Agmar"                  , "x": 13664, "y":  5525, "category": "quest", "questGuideIds": ["weres/werehunter"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Pickpocket"                    , "x":  3797, "y":  6555, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
   ]
 }
