@@ -603,7 +603,7 @@
     { "name": "Elder Grott (20)"              , "x": 12300, "y":  2362, "category": "quest", "questGuideIds": ["1-20/neriak-nektulos/enchanter"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Elder Willam (20)"             , "x": 12302, "y":  2350, "category": "quest", "questGuideIds": ["1-20/neriak-nektulos/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Undead"                        , "x": 10592, "y": 12089, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
-    { "name": "Fippy Darkpaw (5)"             , "x":  4034, "y":  5758, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
+    { "name": "Fippy Darkpaw (5)"             , "x":  4497, "y":  6068, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "druidic cadavers (7)"          , "x":  3731, "y":  5629, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Mechanic Dweezle (10)"         , "x":  3796, "y":  6293, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Garb (10)"                     , "x":  4665, "y":  6595, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
@@ -806,7 +806,7 @@
     { "name": "A loose stone"                 , "x":  4343, "y":  8151, "category": "other", "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Treasure Chest"                , "x":  4356, "y":  6518, "category": "other", "icon": "envelope", "style": {"color":"#f97316"} },
     { "name": "Fippy Darkpaw (5)"             , "x":  3837, "y":  5758, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
-    { "name": "Fippy Darkpaw (5)"             , "x":  4497, "y":  6068, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
+    { "name": "Fippy Darkpaw (5)"             , "x":  4489, "y":  6062, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Fippy Darkpaw (5)"             , "x":  4464, "y":  5771, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Dristan Blane"                 , "x": 13659, "y":  4522, "category": "quest", "questGuideIds": ["23-47/25"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Nascien Vladya"                , "x": 13575, "y":  5567, "category": "quest", "questGuideIds": ["23-47/25"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
@@ -2150,7 +2150,16 @@
     { "name": "Sage Wythin (Druid/Wizard)"    , "x":  5731, "y":  9552, "category": "other", "icon": "Hat Wizard", "style": {"color":"#f1f5f9"} },
     { "name": "Ankextet runner"               , "x":  5948, "y": 10887, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "Skull", "style": {"color":"#f1f5f9"} },
     { "name": "Unessa Agmar"                  , "x": 13664, "y":  5525, "category": "quest", "questGuideIds": ["weres/werehunter"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Old Red (49): Kill Dragon Eels", "x":  3991, "y":  1599, "category": "quest", "questGuideIds": ["30-40-49/group-2-good"], "icon": "map-marker", "style": {"color":"#a855f7"} },
+    { "name": "Lizardman Dreg"                , "x":  6521, "y": 11852, "category": "camp", "levelRange": "15-15", "note": "No Casters/Healers", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Lizardmen"                     , "x":  6315, "y": 11920, "category": "camp", "levelRange": "18-20", "note": "Sha/Warrios", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Hobgobline Skulk"              , "x":  6767, "y": 10639, "category": "camp", "levelRange": "13-13", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Corroded Clockwork"            , "x": 11538, "y":  8923, "category": "camp", "levelRange": "40-45", "note": "Great PL spot for 30-40", "icon": "Skull", "style": {"color":"#f1f5f9"} },
+    { "name": "Tactician Glognar"             , "x":  6819, "y": 11035, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Phaldesh Woulder"              , "x":  6255, "y":  5822, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Ghastly keeper (20)"           , "x":  6872, "y": 11661, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Cawtou (20)"                   , "x":  6635, "y": 10003, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Pickpocket"                    , "x":  3797, "y":  6555, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
-    { "name": "injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
+    { "name": "Injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
   ]
 }
