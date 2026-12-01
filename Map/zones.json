@@ -694,7 +694,7 @@
     { "name": "Lieutenant Geebis (7)"         , "x":  4388, "y":  5930, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "missing guard (7)"             , "x":  4389, "y":  5941, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Wilwalt (10)"                  , "x":  3875, "y":  7388, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
-    { "name": "bandits (10)"                  , "x":  3853, "y":  7012, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
+    { "name": "bandits (10)"                  , "x":  3802, "y":  6758, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Gorbrash Strongarm (10)"       , "x":  6298, "y":  4613, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Tarnina (7)"                   , "x":  4650, "y":  5898, "category": "quest", "questGuideIds": ["1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "dark portal (7)"               , "x":  4999, "y":  5874, "category": "quest", "questGuideIds": ["1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
