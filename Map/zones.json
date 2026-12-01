@@ -603,7 +603,7 @@
     { "name": "Elder Grott (20)"              , "x": 12300, "y":  2362, "category": "quest", "questGuideIds": ["1-20/neriak-nektulos/enchanter"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Elder Willam (20)"             , "x": 12302, "y":  2350, "category": "quest", "questGuideIds": ["1-20/neriak-nektulos/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Undead"                        , "x": 10592, "y": 12089, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
-    { "name": "Fippy Darkpaw (5)"             , "x":  4034, "y":  5758, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
+    { "name": "Fippy Darkpaw (5)"             , "x":  4497, "y":  6068, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist","1-20/qeynos/bard","1-20/qeynos/cleric","1-20/qeynos/enchanter","1-20/qeynos/magician","1-20/qeynos/monk","1-20/qeynos/paladin","1-20/qeynos/rogue","1-20/qeynos/warrior","1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "druidic cadavers (7)"          , "x":  3731, "y":  5629, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Mechanic Dweezle (10)"         , "x":  3796, "y":  6293, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Garb (10)"                     , "x":  4665, "y":  6595, "category": "quest", "questGuideIds": ["1-20/qeynos/alchemist"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
@@ -694,7 +694,7 @@
     { "name": "Lieutenant Geebis (7)"         , "x":  4388, "y":  5930, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "missing guard (7)"             , "x":  4389, "y":  5941, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Wilwalt (10)"                  , "x":  3875, "y":  7388, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
-    { "name": "bandits (10)"                  , "x":  3853, "y":  7012, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
+    { "name": "bandits (10)"                  , "x":  3802, "y":  6758, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Gorbrash Strongarm (10)"       , "x":  6298, "y":  4613, "category": "quest", "questGuideIds": ["1-20/qeynos/warrior"], "icon": "map-marker", "style": {"color":"#a855f7"} },
     { "name": "Tarnina (7)"                   , "x":  4650, "y":  5898, "category": "quest", "questGuideIds": ["1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "dark portal (7)"               , "x":  4999, "y":  5874, "category": "quest", "questGuideIds": ["1-20/qeynos/wizard"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
@@ -2158,6 +2158,8 @@
     { "name": "Tactician Glognar"             , "x":  6819, "y": 11035, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Phaldesh Woulder"              , "x":  6255, "y":  5822, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
     { "name": "Ghastly keeper (20)"           , "x":  6872, "y": 11661, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
-    { "name": "Cawtou (20)"                   , "x":  6635, "y": 10003, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} }
+    { "name": "Cawtou (20)"                   , "x":  6635, "y": 10003, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
+    { "name": "Pickpocket"                    , "x":  3797, "y":  6555, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
   ]
 }
