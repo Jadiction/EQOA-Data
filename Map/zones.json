@@ -2150,9 +2150,14 @@
     { "name": "Sage Wythin (Druid/Wizard)"    , "x":  5731, "y":  9552, "category": "other", "icon": "Hat Wizard", "style": {"color":"#f1f5f9"} },
     { "name": "Ankextet runner"               , "x":  5948, "y": 10887, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "Skull", "style": {"color":"#f1f5f9"} },
     { "name": "Unessa Agmar"                  , "x": 13664, "y":  5525, "category": "quest", "questGuideIds": ["weres/werehunter"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Old Red (49): Kill Dragon Eels", "x":  3991, "y":  1599, "category": "quest", "questGuideIds": ["30-40-49/group-2-good"], "icon": "map-marker", "style": {"color":"#a855f7"} },
+    { "name": "Lizardman Dreg"                , "x":  6521, "y": 11852, "category": "camp", "levelRange": "15-15", "note": "No Casters/Healers", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Lizardmen"                     , "x":  6315, "y": 11920, "category": "camp", "levelRange": "18-20", "note": "Sha/Warrios", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Hobgobline Skulk"              , "x":  6767, "y": 10639, "category": "camp", "levelRange": "13-13", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Corroded Clockwork"            , "x": 11538, "y":  8923, "category": "camp", "levelRange": "40-45", "note": "Great PL spot for 30-40", "icon": "Skull", "style": {"color":"#f1f5f9"} },
     { "name": "Tactician Glognar"             , "x":  6819, "y": 11035, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Phaldesh Woulder"              , "x":  6255, "y":  5822, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
-    { "name": "ghastly keeper (20)"           , "x":  6872, "y": 11661, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Ghastly keeper (20)"           , "x":  6872, "y": 11661, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
     { "name": "Cawtou (20)"                   , "x":  6635, "y": 10003, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} }
   ]
 }
