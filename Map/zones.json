@@ -2160,6 +2160,9 @@
     { "name": "Ghastly keeper (20)"           , "x":  6872, "y": 11661, "category": "quest", "questGuideIds": ["1-20/oggok/shaman"], "icon": "map-marker", "style": {"color":"#f1f5f9"} },
     { "name": "Cawtou (20)"                   , "x":  6635, "y": 10003, "category": "quest", "questGuideIds": ["1-20/oggok/warrior"], "icon": "info-circle", "style": {"color":"#f1f5f9"} },
     { "name": "Pickpocket"                    , "x":  3797, "y":  6555, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
-    { "name": "Injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
+    { "name": "Injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Gravedigger Joe"               , "x":  4888, "y":  7347, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Druidic Cadavers"              , "x":  3722, "y":  5622, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "Captain Pejon"                 , "x":  3818, "y":  5517, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
   ]
 }
