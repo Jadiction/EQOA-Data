@@ -19,7 +19,7 @@
     {
       "id": "firstRun",
       "title": "Initial in-game setup",
-      "text": "#### First connection\n- Accept the license agreement if prompted.\n- ![Format the new memory card|376x139](how_to_play_11) If the game asks, format and prepare the new memory card.\n- ![Open Network Setup|392x41](how_to_play_12) Open `Network Setup` and choose `Add Setting > SCE/Ethernet Network Adaptor`.\n- Choose `Not Required` for PPPoE. Leave both IP and DNS on `Auto`.\n- Name and save the connection. You can test it before returning to the main menu.\n- Choose `Play` and select your saved connection."
+      "text": "#### First connection\n- Accept the license agreement if prompted.\n- ![Format the new memory card|376x139](how_to_play_11) If the game asks, format and prepare the new memory card.\n- ![Open Network Setup|392x41](how_to_play_12) Open `Network Setup` and choose `Add Setting > SCE/Ethernet Network Adaptor`.\n- Choose `Not Required` for PPPoE. Leave both IP and DNS on `Auto`.\n- Name and save the connection. You can test it before returning to the main menu.\n- Choose `Play` and select your saved connection. test"
     }
   ],
   "servers": [
