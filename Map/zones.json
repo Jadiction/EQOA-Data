@@ -1480,8 +1480,7 @@
     { "name": "Ratman"                        , "x":  3026, "y": 11363, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Gargoyle"                      , "x":  2663, "y": 11028, "category": "camp", "levelRange": "50-53", "note": "South Barren Coast. Strong melee mobs with quest-related drops.", "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Ti'Rizeth"                     , "x":  2878, "y": 10920, "category": "camp", "levelRange": "1-1", "icon": "warehouse", "style": {"color":"#f1f5f9"} },
-    { "name": "Ratman"                        , "x":  2747, "y": 10631, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
-    { "name": "Ratman"                        , "x":  3083, "y": 10628, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "Ratman"                        , "x":  2747, "y": 10632, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Undead Village"                , "x":  7584, "y":  5555, "category": "camp", "levelRange": "31-33", "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Bandits"                       , "x":  8406, "y":  5437, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
     { "name": "Mermen"                        , "x":  2791, "y": 10314, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
@@ -2163,6 +2162,8 @@
     { "name": "Injured guard"                 , "x":  4217, "y":  6803, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
     { "name": "Gravedigger Joe"               , "x":  4888, "y":  7347, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
     { "name": "Druidic Cadavers"              , "x":  3722, "y":  5622, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
-    { "name": "Captain Pejon"                 , "x":  3818, "y":  5517, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} }
+    { "name": "Captain Pejon"                 , "x":  3818, "y":  5517, "category": "other", "icon": "map-marker", "style": {"color":"#f1f5f9"} },
+    { "name": "KAPPA DRUDGE"                  , "x":  5930, "y":  6174, "category": "camp", "levelRange": "1-1", "icon": "users", "style": {"color":"#f1f5f9"} },
+    { "name": "test"                          , "x":  4074, "y":  5227, "category": "rare-mob", "icon": "Dragon", "style": {"color":"#f1f5f9"} }
   ]
 }
