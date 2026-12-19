@@ -118,3 +118,54 @@ Examples:
 - `1-20_freeport_bard_level_1_example.png`
 - `17_klick_anon_example.png`
 - `35_idol_of_lust.png`
+
+# Editing the How to Play guide
+
+Edit [how_to_play.json](./how_to_play.json). The page follows the order of both the `pcsx2` and `servers` arrays.
+
+## Add a shared PCSX2 step
+
+Insert an object anywhere in the top-level `pcsx2` array. Each object becomes one numbered accordion section. The title is plain text and the body supports Markdown.
+
+```json
+{
+  "title": "Check your controller",
+  "text": "- Open **Settings > Controllers**.\n- Test each button."
+}
+```
+
+## Add instructions for one server
+
+Give the shared step a unique `id`, such as `controller`. Inside that server's `pcsx2` object, use the same ID under `steps`. Either `before` or `after` can be omitted. Keep the ID when you move or rename the step.
+
+```json
+{
+  "steps": {
+    "controller": {
+      "after": "Save your controller profile."
+    }
+  }
+}
+```
+
+For a single connection method, follow EQOAClassic's example. For multiple methods, see Sandstorm's `pcsx2.connections`. Set `step` to the ID where the radio buttons belong. Each option has a `label`, an optional `hint`, and its own `steps` using the same IDs. The first option is selected by default. Its instructions can affect several steps.
+
+## Add a server
+
+Copy a server in `servers` and give it a unique `id` (the displayed name). Update its `url`, `theme`, `summary`, and `overview`. The optional `icon` accepts `rook`, `hourglass`, `wind`, or a PrimeIcons class such as `pi pi-star`. Omitting it uses the server icon.
+
+- Include only the supported methods. The `browser`, `client`, and `ps2` guides use Markdown with headings like `### 1. Get started`. Set `androidClient` to `true` when the desktop client also supports Android.
+- Use `"pcsx2": {}` to include the shared guide unchanged. Omit `pcsx2` to hide it.
+- Use `notice` to display a message in place of the method selector and instructions.
+- A new server shows unavailable counts until our status collector (5 minute intervals) returns a reading under its ID. The cards calculate averages and peaks from the saved totals.
+
+## Set a release date
+
+Set `release` alongside `summary`. The card formats it using the visitor’s browser locale.
+
+| Example value | Display |
+| --- | --- |
+| `"2026-12"` | Month and year |
+| `"2026-12-22"` | Same calendar date worldwide |
+| `"2026-12-22T18:00:00Z"` | Local date, time and time zone. Use `Z` for UTC or an offset such as `-06:00`. |
+| `null` | To be announced |

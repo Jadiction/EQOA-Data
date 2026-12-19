@@ -1,8 +1,127 @@
 {
   "title": "How to play EQOA: Frontiers",
-  "description": "Currently the only live server for EQOA: Frontiers is Sandstorm. EQOAEmu is a planned server in the future.",
-  "Sandstorm": "### 1. Prepartion - Download the required files (provided externally)\n- Download and install the PS2 emulator: [PCSX2 Download Page](https://pcsx2.net/downloads/)\n- Download Sandstorm's pnatch file: [Sandstorm's Website](https://eqoa.live/)\n    - Currently this is labeled as [eeee1fcc.pnatch](https://eqoa.live/eeee1fcc.pnach)\n- PS2 BIOS: [BIOS Dump Instructions](https://pcsx2.net/docs/setup/bios/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://www.emuparadise.me/roms/search.php?query=ps2+bios&section=all).\n- ISO file: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html).\n     # You should have these 4 files:\n        📁 Downloads/  \n        ├── 📄pcsx2-vx.x.x-windows-x64-installer.exe      # PS2 Emulator  \n        ├── 📄eeee1fcc.pnach                              # Sandstorm patch  \n        ├── 📄ps2-023a-20080220.bin                       # BIOS file (can vary, but will be a .bin)  \n        └── 📄EverQuest-Online-Adventures-Frontiers.iso   # Game ISO\n\n### 2. Installing and setting up PCSX2\n# Installation\n- Run the installer (pcsx2-vx.x.x-windows-x64-installer.exe)\n- Choose `Standard installation`\n- Destination location can be anywhere you like, I.E the default `C:\\\\Program Files\\\\PCSX2`\n# Setup\n- Open your download directory with the required files above and the destination directory you chose directly above to move the required files over. \n  - Copy the 📄Sandstorm `.pnatch` file and paste into the 📂`cheats` folder, then go back to PSX2\n  - Copy the 📄BIOS `.bin` file and paste into the 📂`bios` folder, then go back to PCSX2\n  - Create a 📂`games` folder, copy the 📄EverQuest-Online-Adventures-Frontiers `.iso` file and paste it into it\n# You should have these 3 folders with files in them:\n        📁 PCSX2/\n        ├── 📂 cheats/\n        │   └── 📄 eeee1fcc.pnach\n        ├── 📂 bios/\n        │   └── 📄 ps2-023a-20080220.bin\n        └── 📂 games/\n            └── 📄 EverQuest-Online-Adventures-Frontiers.iso\n- ![Setup Wizard 1|310x194](how_to_play_1) Launch PCSX2 and you'll be prompted with the Setup Wizard\n- ![Setup Wizard 2|310x194](how_to_play_2) Navigate to your destination directory, if not already, then choose the 📂`bios` folder, click \"Next\"\n- ![Setup Wizard 3|310x194](how_to_play_3) Click `Add` and select your📂`games` folder, click yes to scanning recursively (not important), click \"Next\"\n- Leave the controller setup to DualShock 2, click \"Next\"\n- Click \"Finish\"\n> If you plan to dualbox, you will run this again with the portable option.\n\n### 3. Configuring PCSX2 for EQOA - Frontiers\n- ![EQOA Configuration 1|310x194](how_to_play_4) In PCSX2, click `Settings` at the top and click `Emulation`\n- ❗Important - Turn on `Enable Cheats` (![EQOA Configuration 2|98x32](how_to_play_5))\n- ![EQOA Configuration 3|310x194](how_to_play_6)❗Important - On the left - click `Memory Cards` > `Create` > Any name & `32 MB` > OK\n - ![EQOA Configuration 4|417x133](how_to_play_7) Right click your memory card > `Use for Slot 1`, uncheck Slot 2 to look like the left image\n-  ![EQOA Configuration 5|593x104](how_to_play_8)❗Important - On the left - click `Network & HDD` > turn on `Enabled` > Set \"Ethernet Device Type\" to `Sockets` and \"Ethernet Device\" to `Auto`. Close settings window\n- ❗Important - Right click the EQOA game > click `Properties`> On the left, click `Cheats` > Turn on Sandstorm DNAS cheats, close settings window  ![EQOA Configuration 6|815x192](how_to_play_9)\n  - *Optional* visual settings:\n    - Graphics > Apply Widescreen Patches \n    - Graphics > Apply No-Interlacing Patches\n    - Graphics > Rendering > Anisotropic Filtering > 16x\n  - # Map your controller settings\n    - In PCSX2, click `Settings` at the top and click `Controllers`\n    - Click Controller Port 1 > Map as needed > `Automatic Mapping` for your controller (recommended) or keyboard\n       > 💡Tip: If you have a controller, set `USB Port 1` to \"HID Keyboard (Konami)\" so you can type with your PC's keyboard\n\n### 4. Initial in game setup\n- ![EQOA Game Setup 1|546x284](how_to_play_10) Double click the game to launch it\n- Agree to EULA to proceed\n- ![EQOA Game Setup 2|376x139](how_to_play_11) As prompted, format your memory card and prepare it\n-  ![EQOA Game Setup 1|392x41](how_to_play_12) Go to the `Network Settings`, use all default settings > `Add Setting` > `SCE/Ethernet Network Adaptor` > `Not Required` > `Auto` > `Auto` > Any setting name > Test connection (optional) > Go back to main menu\n- Go to `Play` and use the network you created.\n- Create your account or login to an existing account and you're ready to play!",
-  "EQOAEmu": "[Not available yet](https://eqoaemu.com/index.php/client-setup/).  \nCurrently in [Alpha](https://eqoaemu.com/alpha/).",
+  "description": "Compare EQOAClassic, Sandstorm and EQOAEmu and learn how to play EQOA: Frontiers in a browser, with a native client, on PCSX2 or on a PS2.",
+  "pcsx2": [
+    {
+      "id": "preparation",
+      "title": "Preparation - download the required files (provided externally)",
+      "text": "- Download the emulator: [PCSX2 Download Page](https://pcsx2.net/downloads/)\n - PS2 BIOS: [BIOS Dump Instructions](https://pcsx2.net/docs/setup/bios/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://www.emuparadise.me/roms/search.php?query=ps2+bios&section=all).\n- ISO file from your game disc: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html).\n\n**You should have three files.** These filenames are examples.\n\n```text\n📁 Downloads\\\n├── pcsx2-vx.x.x-windows-x64-installer.exe\n├── ps2-023a-20080220.bin\n└── EverQuest-Online-Adventures-Frontiers.iso\n```"
+    },
+    {
+      "id": "setup",
+      "title": "Install PCSX2 and set up your connection",
+      "text": "#### Installation\n- Run `pcsx2-vx.x.x-windows-x64-installer.exe` and choose `Standard installation`.\n- Choose an installation folder or keep the default `C:\\Program Files\\PCSX2`.\n\n#### Set up your folders\n- Open your **📂Downloads** and your **📂PCSX2** data folder.\n  - Copy the downloaded 📄BIOS `.bin` file and paste into the 📂`bios` folder inside **PCSX2**\n  - Create a 📂`games` folder in the 📂PCSX2\\ folder (not inside bios), then copy the 📄EverQuest-Online-Adventures-Frontiers `.iso` file and paste it into it\n\n#### Your PCSX2 folder should now look like this:\n```text\n📁 PCSX2\\\n├── 📂 bios\\\n│   └── 📄 ps2-023a-20080220.bin\n└── 📂 games\\\n    └── 📄 EverQuest-Online-Adventures-Frontiers.iso\n```\n\n#### Running the setup wizard\n- ![PCSX2 setup wizard|310x194](how_to_play_1) Launch **PCSX2** (the `.exe` in your Downloads) to start the setup wizard. A standard Windows installation usually keeps your data in `Documents\\PCSX2`, separate from the program files.\n- ![Choose the PS2 BIOS|310x195](how_to_play_2) Click the \"Browse\" button to select your 📂`bios` folder, then choose your BIOS. Click \"Next\".\n- ![Add the games folder|310x287](how_to_play_3) Click `Add`, select your 📂`games` folder and allow PCSX2 to scan subfolders. Click \"Next\".\n- Leave the controller set to `DualShock 2`, click \"Next\" and then \"Finish\".\n\n> If you plan to dualbox or run multiple clients, you will run this again with the portable option."
+    },
+    {
+      "title": "Configure PCSX2 for EQOA",
+      "text": "#### Memory card and network\n- ![Create a memory card|310x288](how_to_play_6) Open `Settings > Memory Cards`, click `Create`, enter a name, choose `32 MB` and click `OK`.\n- ![Assign the memory card to Slot 1|417x133](how_to_play_7) Right-click the new card, choose `Use for Slot 1` and uncheck Slot 2.\n- ![Ethernet settings|593x104](how_to_play_8) Open `Settings > Network & HDD` and enable Ethernet. Set `Ethernet Device Type` to `Sockets` and `Ethernet Device` to `Auto`. Close the settings window.\n\n#### Optional graphics settings\n- Turn on `Graphics > Apply Widescreen Patches`.\n- Turn on `Graphics > Apply No-Interlacing Patches`.\n- Set `Graphics > Rendering > Anisotropic Filtering` to `16x`.\n\n#### Map your controller\n- In `Settings > Controllers`, select `Controller Port 1`.\n- Use `Automatic Mapping` for your controller (recommended) or keyboard. Adjust individual buttons as needed.\n\n> 💡 If you use a controller, set `USB Port 1` to `HID Keyboard (Konami)` to type with your PC keyboard."
+    },
+    {
+      "id": "firstRun",
+      "title": "Initial in-game setup",
+      "text": "#### First connection\n- Accept the license agreement if prompted.\n- ![Format the new memory card|376x139](how_to_play_11) If the game asks, format and prepare the new memory card.\n- ![Open Network Setup|392x41](how_to_play_12) Open `Network Setup` and choose `Add Setting > SCE/Ethernet Network Adaptor`.\n- Choose `Not Required` for PPPoE. Leave both IP and DNS on `Auto`.\n- Name and save the connection. You can test it before returning to the main menu.\n- Choose `Play` and select your saved connection."
+    }
+  ],
+  "servers": [
+    {
+      "id": "EQOAClassic",
+      "url": "https://eqoaclassic.com/",
+      "icon": "rook",
+      "androidClient": true,
+      "theme": {
+        "dark": "#7fc4d8",
+        "light": "#21677d"
+      },
+      "summary": "Play vanilla EQOA: Frontiers with optional QoL features on **Live** or explore new races, custom features, and raids on **Heirloom**.\n[Open source](https://github.com/DabDavis/eqoa-server)",
+      "release": "2026-12-22",
+      "overview": "EQOAClassic is an [open-source project](https://github.com/DabDavis/eqoa-server) with two servers. Its custom client adds quality of life features such as a map, minimap, rendering more than 25 entities and much more customization settings.\n\n**Live** keeps the original ten races and class choices. You can create an **[OG]** character to turn off modern conveniences like the map and quest tracker to keep the vanilla experience. You can optionally create a hardcore character (no deaths, or outside help) with the **[HC]** tag.\n\n**Heirloom** is EQOA with custom content and events. It adds various new playable races, gear that grows with your character and instanced raids. You can hire up to three mercenaries to fill out your group.\n\nSee the [EQOAClassic wiki](https://wiki.eqoaclassic.com/) for more details.",
+      "browser": "### 1. Open the web client\n- Make an ISO file from your game disc: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html). Leave it unpatched.\n- Open the [EQOAClassic web client](https://eqoaclassic.com/eqoa/play/) in Chrome or Edge with WebGPU enabled.\n\n### 2. Load the game\n- Under `Disc image`, select your Frontiers `.iso`. The file stays on your device.\n- Check `Remember my disc images in this browser` to reuse it next time.\n- Click `Start`, then choose `Play` at the title screen.\n- Sign in with your EQOAClassic username and password. Your first login creates your account.\n- Choose the **Live** or **Heirloom** server. Compare at [eqoaclassic.com](https://eqoaclassic.com/#realms).\n- Select or create a character.",
+      "client": "### 1. Get the EQOAClassic client app\n- Make an ISO file from your game disc: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html). Leave it unpatched.\n- [Download the client for your device](https://eqoaclassic.com/#play).\n- **Windows, macOS or Linux** - Extract the archive and run the client.\n- **Android** - Install the `.apk` and open the app.\n\n### 2. Start playing\n- Select your Frontiers `.iso` when prompted. The client remembers its location.\n- Choose `Play` at the title screen.\n- Sign in with your EQOAClassic username and password. Your first login creates your account.\n-Choose the **Live** or **Heirloom** server. Compare at [eqoaclassic.com](https://eqoaclassic.com/#realms).\n- Select or create a character.",
+      "pcsx2": {
+        "steps": {
+          "preparation": {
+            "before": "Use the **US edition of EQOA: Frontiers** (`SLUS-20744`). EQOAClassic requires an unmodified ISO and does not support PAL."
+          },
+          "setup": {
+            "after": "#### Set up the EQOAClassic loader\n- Download [EQOABOOT.ELF](https://eqoaclassic.com/ps2/EQOABOOT.ELF) from [EQOAClassic](https://eqoaclassic.com/ps2/) and save it anywhere on your PC. The loader directs the game to EQOAClassic each time you start it.\n- If you previously used Sandstorm, right-click your original game in PCSX2. Open `Properties > Cheats` and disable `Sandstorm DNAS/DNS/code patch`. Leaving it enabled sends you to Sandstorm.\n- Optional graphics and camera codes are available in [EQOAClassic's PNACH file](https://eqoaclassic.com/ps2/SLUS-20744_eeee1fcc.pnach). The loader handles the connection on its own."
+          },
+          "firstRun": {
+            "before": "- In PCSX2, use `File > Open File` to start `EQOABOOT.ELF` each time you play.\n- At `NOW LOAD YOUR GAME DISC`, choose `System > Change Disc > From File` and select your **original US Frontiers ISO**.\n- The game starts automatically and checks for updates. If you reach the login screen directly, skip to sign-in.",
+            "after": "#### Sign in to EQOAClassic\nEnter your EQOAClassic username and password. A new username creates an account on first login. You can reuse your PC or browser login.\n\nChoose the **Live** or **Heirloom** server. Compare at [eqoaclassic.com](https://eqoaclassic.com/#realms)."
+          }
+        }
+      },
+      "ps2": "### 1. Prepare your PS2\n- Connect your PS2 to your router with an Ethernet cable. A full-size PS2 needs a network adapter.\n- [Get EQOABOOT.ELF](https://eqoaclassic.com/ps2/) and copy it to a USB drive or memory card.\n\n### 2. Start the game\n- Insert your original US Frontiers disc. Use Free McBoot or wLaunchELF to run `EQOABOOT.ELF`.\n- If prompted, set up a network connection with automatic IP and DNS settings.\n- Sign in with your EQOAClassic username and password. Your first login creates your account.\n- Choose the **Live** or **Heirloom** server. Compare at [eqoaclassic.com](https://eqoaclassic.com/#realms).\n- Select or create a character."
+    },
+    {
+      "id": "EQOAEmu",
+      "url": "https://eqoaemu.com/",
+      "icon": "hourglass",
+      "theme": {
+        "dark": "#bba7df",
+        "light": "#665387"
+      },
+      "summary": "A long-awaited project dedicated to recreating an accurate live-like, EQOA: Frontiers vanilla experience.\n[Open source](https://github.com/EQOAReturnHome/EQOAGameServer) (planned)",
+      "release": "2026",
+      "overview": "EQOAEmu aims to recreate Frontiers as it played on the original servers. The planned setup uses **PCSX2** to run the original game with no confirmation of a custom client.\n\nPublic access is expected soon.",
+      "notice": "EQOAEmu isn't open to the public yet. Check [EQOAEmu](https://eqoaemu.com/) for release news and [setup instructions](https://eqoaemu.com/index.php/client-setup/)."
+    },
+    {
+      "id": "Sandstorm",
+      "url": "https://eqoa.live/",
+      "icon": "wind",
+      "theme": {
+        "dark": "#ffb365",
+        "light": "#984a19"
+      },
+      "summary": "Revisit Tunaria with custom balance changes, achievements and new raid bosses.\n[Closed source](https://eqoa.live/story.html)",
+      "release": "2026",
+      "overview": "Sandstorm rebuilds EQOA while making its own balance changes and events. Rules to note: Maximum multi-boxing per individual: **2** (recently changed to **1**). Use of macros is strictly prohibited.\n\n**Adventuring** includes achievements with cosmetic rewards, customizable combat text and the ability to buy back items you sold during your current session.\n\n**Raiding** includes new encounters on the Isle of Dread and changes to familiar zones. You can trade Plane of Sky shards with other players, and some Plane of Disease bosses have higher spell drop rates.\n\nSee the [Sandstorm changes](https://wiki.eqoa.live/index.php?title=Sandstorm_Changes) and [update notes](https://eqoa.live/updates.html) for details.",
+      "browser": "### 1. Open the web client\n- Make an ISO file from your game disc: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html). Leave it unpatched.\n- Open the [Sandstorm web client](https://eqoa.live/webclient/) in Chrome or Edge with WebGPU enabled.\n\n### 2. Load the game\n- Under `Disc image`, select your Frontiers `.iso`. The file stays on your device.\n- Check `Remember my disc images in this browser` to reuse it next time.\n- Click `Start`, then choose `Play` at the title screen.\n- Sign in or choose `Create User Name` to register a Sandstorm account.\n- Select the server, then choose or create a character.",
+      "client": "### 1. Get the Sandstorm client\n- Make an ISO file from your game disc: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html). Leave it unpatched.\n- [Download Sandstorm's native client](https://eqoa.live/native.html) for your 64-bit computer. Save it in its own folder under Documents so it can update itself.\n- **Windows** - Double-click the `.exe`.\n- **macOS or Linux** - Open a terminal in that folder. Run `chmod +x filename`, then `./filename`, replacing `filename` with the downloaded file's name.\n\n### 2. Start playing\n- Select your Frontiers `.iso` when prompted. The client remembers its location.\n- Choose `Play` at the title screen. Skip network setup.\n- Sign in or choose `Create User Name` to register a Sandstorm account.\n- Select the server, then choose or create a character.",
+      "pcsx2": {
+        "steps": {
+          "preparation": {
+            "before": "Use **US Frontiers** or the **European (PAL) edition of EQOA**. The original US release before Frontiers is unsupported."
+          },
+          "firstRun": {
+            "after": "#### Sign in to Sandstorm\nSign in with your Sandstorm account or choose `Create User Name` to register. Select the server, then choose or create your character."
+          }
+        },
+        "connections": {
+          "step": "setup",
+          "title": "Choose how to connect to Sandstorm",
+          "options": [
+            {
+              "label": "xdelta patcher",
+              "hint": "Create a separate US Frontiers ISO",
+              "steps": {
+                "setup": {
+                  "after": "- Download [sandstorm.xdelta](https://eqoa.live/sandstorm.xdelta). If it opens in your browser, right-click the link and choose `Save link as`.\n- Open the [online patcher](https://kotcrab.github.io/xdelta-wasm/) (runs in browser). Select your original US Frontiers ISO as the source and `sandstorm.xdelta` as the patch.\n- Apply the patch. Save the downloaded copy in your 📂`games` folder with a distinct name such as `EQOA-Sandstorm.iso`. Keep your original ISO for other servers.\n- If PCSX2 is already open, rescan your games folder so the new copy appears. Leave the Sandstorm DNAS cheat disabled for this copy.\n\nPrefer a desktop tool? Use [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) or follow [Sandstorm's xdelta3 instructions](https://eqoa.live/install.html)."
+                },
+                "firstRun": {
+                  "before": "- In PCSX2, open the **patched Sandstorm ISO** you saved during setup, such as `EQOA-Sandstorm.iso`."
+                }
+              }
+            },
+            {
+              "label": "PNACH file",
+              "hint": "Keep the original US or PAL ISO",
+              "steps": {
+                "setup": {
+                  "after": "- Choose the file for your disc from [Sandstorm's install page](https://eqoa.live/install.html). Use [eeee1fcc.pnach](https://eqoa.live/eeee1fcc.pnach) for **US Frontiers** or [973e3177.pnach](https://eqoa.live/973e3177.pnach) for **European / PAL EQOA**.\n- In PCSX2, select `Tools > Open Data Directory`. Save the file in the 📂`cheats` folder. If the file opens as text in your browser, use `Save link as` and keep the `.pnach` extension.\n- ![Open Emulation settings|310x170](how_to_play_4) Open `Settings > Emulation`.\n- ![Enable Cheats|98x32](how_to_play_5) Turn on `Enable Cheats` and close the settings window.\n- ![Open game properties|546x284](how_to_play_10) Right-click the original game in PCSX2 and choose `Properties > Cheats`.\n- ![Enable the Sandstorm patch|815x192](how_to_play_9) Check `Sandstorm DNAS/DNS/code patch` for US Frontiers or `Sandstorm DNAS/DNS patch` for PAL. Close the properties window."
+                },
+                "firstRun": {
+                  "before": "- Double-click your **original, unpatched ISO** in PCSX2. The enabled Sandstorm cheat connects you to the server at launch."
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ps2": "### 1. Prepare your PS2\n- Connect your PS2 to your router with an Ethernet cable. A full-size PS2 needs a network adapter.\n- Set up Free McBoot with Open PS2 Loader (OPL), or use a PS2 that can boot burned discs.\n- Make an ISO file from your game disc: [ISO Dump Instructions](https://pcsx2.net/docs/setup/dumping/)\n    > ⚠️ Most people are not able to do this. At your own risk, you can [search externally](https://romsfun.me/roms/playstation-2/everquest-online-adventures-frontiers.html). Leave it unpatched.\n\n### 2. Start the game\n**US Frontiers**\n- Download [sandstorm.xdelta](https://eqoa.live/sandstorm.xdelta) and open the [online patcher](https://kotcrab.github.io/xdelta-wasm/).\n- Select the original US Frontiers ISO as the source and `sandstorm.xdelta` as the patch. Apply it and save the new ISO separately.\n- Launch the patched ISO from USB or an internal drive with OPL, or burn it to a disc and boot it.\n\n**Alternative for consoles that can load cheats**\n- Follow [Sandstorm's cheat file instructions](https://eqoa.live/install.html) with the original game. Use [973e3177.pnach](https://eqoa.live/973e3177.pnach) for European (PAL) EQOA or the [older US Frontiers file](https://eqoa.live/old/eeee1fcc.pnach) for the US disc. The latest US cheat file only works in PCSX2.\n\n### 3. Set up your first connection\n- Accept the license agreement. If prompted, format and prepare your new memory card.\n- Open `Network Settings > Add Setting` and choose `SCE/Ethernet Network Adaptor`.\n- Choose `Not Required` for PPPoE. Set both IP and DNS to `Auto`, then name and save the connection.\n- Return to the main menu, choose `Play` and select the saved connection.\n- Sign in or choose `Create User Name` to register a Sandstorm account.\n- Select the server, then choose or create a character."
+    }
+  ],
   "contributors": [
     {
       "login": "Jadiction",
