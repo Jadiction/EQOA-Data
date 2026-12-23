@@ -62,7 +62,7 @@
         "light": "#665387"
       },
       "summary": "A long-awaited project dedicated to recreating an accurate live-like, EQOA: Frontiers vanilla experience.\n[Open source](https://github.com/EQOAReturnHome/EQOAGameServer) (planned)",
-      "release": "2026",
+      "release": "2026-12-30",
       "overview": "EQOAEmu aims to recreate Frontiers as it played on the original servers. The planned setup uses **PCSX2** to run the original game with no confirmation of a custom client.\n\nPublic access is expected soon.",
       "notice": "EQOAEmu isn't open to the public yet. Check [EQOAEmu](https://eqoaemu.com/) for release news and [setup instructions](https://eqoaemu.com/index.php/client-setup/)."
     },
