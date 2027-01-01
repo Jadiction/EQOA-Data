@@ -152,7 +152,7 @@ For a single connection method, follow EQOAClassic's example. For multiple metho
 
 ## Add a server
 
-Copy a server in `servers` and give it a unique `id` (the displayed name). Update its `url`, `theme`, `summary`, and `overview`. The optional `icon` accepts `rook`, `hourglass`, `wind`, or a PrimeIcons class such as `pi pi-star`. Omitting it uses the server icon.
+Copy a server in `servers` and give it a unique `id` (the displayed name). Update its `url`, `theme`, `summary`, and `overview`. The optional `icon` accepts `rook`, `HouseChimney`, `wind`, or a PrimeIcons class such as `pi pi-star`. New icons from FontAwesome can be approved. Omitting it uses the server icon.
 
 - Include only the supported methods. The `browser`, `client`, and `ps2` guides use Markdown with headings like `### 1. Get started`. Set `androidClient` to `true` when the desktop client also supports Android.
 - Use `"pcsx2": {}` to include the shared guide unchanged. Omit `pcsx2` to hide it.
